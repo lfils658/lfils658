@@ -1,18 +1,18 @@
 # WELCOME TO LFILS658
 ---VIBECODED SOFTWARE SPECIALISTS---
- - MAIN SITE: <a href="http://lfils658.atwebpages.com">lfils658.atwebpages.com</a>
- - MIRROR SITE: <a href="https:lfils6587.github.io">lfils658.github.io</a>
+ - MAIN SITE: [lfils658.atwebpages.com](http://lfils658.atwebpages.com)
+ - MIRROR SITE: [lfils658.github.io](https://lfils658.github.io)
 
 ## PROJECTS
-  - <a href="https://gltis-nmcedu.hub.arcgis.com/">Great Lakes Traffic and Information System</a>
-  - <a href="http://lfils658.atwebpages.com/projects/gltv/v3/">Great Lakes Television</a>
-  - <a href="http://ti-game.mywebcommunity.org/">Text Invaders</a>
+  - [Great Lakes Traffic and Information System](https://gltis-nmcedu.hub.arcgis.com/)
+  - [Great Lakes Television](http://lfils658.atwebpages.com/projects/gltv/v3/)
+  - [Text Invaders](http://ti-game.mywebcommunity.org/)
 
 ## NEWS
 LFILS658 may be migrating projects to GitHub. Stay tuned for more updates.
 
 ## CONTATCT
-  - <a href="mailto:lfil658@gmail.com">lfils658@gmail.com</a>
+  - [lfils658@gmail.com](mailto:lfil658@gmail.com)
 
 Copyright &copy; the law offices of Dewie, Cheetham, and Howe. 
 
