@@ -9,7 +9,7 @@
   - [Text Invaders](http://ti-game.mywebcommunity.org/)
 
 ## NEWS
-LFILS658 may be migrating projects to GitHub. Stay tuned for more updates.
+LFILS658 may be migrating certain projects to GitHub. Stay tuned for more updates.
 
 ## CONTATCT
   - [lfils658@gmail.com](mailto:lfil658@gmail.com)
