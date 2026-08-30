@@ -4,10 +4,10 @@
  - MIRROR SITE: [lfils658.github.io](https://lfils658.github.io)
 
 ## PROJECTS
-  - [Startpage (NEW!)](https://lfils658.github.io/startpage/) 
+  - [Startpage](https://lfils658.github.io/startpage/) (NEW!)
   - [Great Lakes Traffic and Information System](https://gltis-nmcedu.hub.arcgis.com/)
   - [Great Lakes Television](http://lfils658.atwebpages.com/projects/gltv/v3/)
-  - [Text Invaders](http://ti-game.mywebcommunity.org/)
+  - [Text Invaders](https://github.com/lfils658/TI-GAME/) (NOW ON GITHUB!)
 
 ## NEWS
 LFILS658 may be migrating certain projects to GitHub. Stay tuned for more updates.
