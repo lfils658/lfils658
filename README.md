@@ -1,5 +1,5 @@
 # WELCOME TO LFILS658
----VIBECODED SOFTWARE SPECIALISTS---
+--- SPAGHETTI CODE SOFTWARE SPECIALISTS ---
  - MAIN SITE: [lfils658.atwebpages.com](http://lfils658.atwebpages.com)
  - MIRROR SITE: [lfils658.github.io](https://lfils658.github.io)
 
@@ -15,5 +15,3 @@
   - [lfils658@gmail.com](mailto:lfil658@gmail.com)
 
 Copyright &copy; the law offices of Dewie, Cheetham, and Howe. 
-
-
