@@ -4,7 +4,7 @@
  - MIRROR SITE: [lfils658.github.io](https://lfils658.github.io)
 
 ## GITHUB PROJECTS
-  - [Startpage](https://lfils658.github.io/startpage/) (NEW!)
+  - [Startpage](https://github.com/lfils658/startpage/) (NEW!)
   - [Text Invaders](https://github.com/lfils658/TI-GAME/) (NOW ON GITHUB!)
 
 ## OTHER PROJECTS
