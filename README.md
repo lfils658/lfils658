@@ -1,6 +1,6 @@
-# WELCOME TO LFILS658
- - MAIN SITE: [lfils658.github.io](https://lfils658.github.io)
- - MIRROR SITE: [lfils658.atwebpages.com](http://lfils658.atwebpages.com)
+
+<h1 align="center">WELCOME TO LFILS658</h1>
+<h3 align="center"><a href="https://lfils658.github.io">LFILS658 HOMEPAGE</h3>
 
 ## GITHUB PROJECTS
   - [Startpage](https://github.com/lfils658/startpage/) (NEW!)
