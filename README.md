@@ -1,6 +1,12 @@
-
-<h1 align="center">WELCOME TO LFILS658</h1>
-<h3 align="center"><a href="https://lfils658.github.io">LFILS658 HOMEPAGE</h3>
+<div align="center">
+  
+  <img src="LF_icon_DARK.ico" alt="LFILS658 LOGO">
+  
+  # WELCOME TO LFILS658
+  
+  ### [LFILS658 HOMEPAGE](https://lfils658.github.io)
+  
+</div>
 
 ## GITHUB PROJECTS
   - [Startpage](https://github.com/lfils658/startpage/) (NEW!)
