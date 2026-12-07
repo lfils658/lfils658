@@ -9,12 +9,10 @@
 </div>
 
 ## GITHUB PROJECTS
-  - [Startpage](https://github.com/lfils658/startpage/) (NEW!)
-  - [Text Invaders](https://github.com/lfils658/TI-GAME/) (NOW ON GITHUB!)
+  - [Great Lakes Television](https://github.com/lfils658/gltv/) (NEW!)
+  - [Startpage](https://github.com/lfils658/startpage/) 
+  - [Text Invaders](https://github.com/lfils658/TI-GAME/) 
 
-## OTHER PROJECTS
-  - [Great Lakes Traffic and Information System](https://gltis-nmcedu.hub.arcgis.com/) (WIP)
-  - [Great Lakes Television](http://lfils658.atwebpages.com/projects/gltv/v3/)
 
 ## CONTATCT
   - [lfils658@gmail.com](mailto:lfil658@gmail.com)
